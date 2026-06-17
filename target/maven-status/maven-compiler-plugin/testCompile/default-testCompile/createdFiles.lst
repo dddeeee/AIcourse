@@ -1,0 +1,4 @@
+com\aicourse\saucedemo\tests\CartTest.class
+com\aicourse\saucedemo\tests\LogoutTest.class
+com\aicourse\saucedemo\base\BaseTest.class
+com\aicourse\saucedemo\tests\LoginTest.class

@@ -1,0 +1,9 @@
+# Copy to src/main/resources/config-local.properties for local overrides
+base.url=https://www.saucedemo.com
+browser=chrome
+headless=false
+timeout.ms=10000
+page.load.timeout.ms=30000
+username=standard_user
+password=secret_sauce
+locked.username=locked_out_user

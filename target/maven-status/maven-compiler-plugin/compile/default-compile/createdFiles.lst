@@ -1,0 +1,5 @@
+com\aicourse\saucedemo\pages\CartPage.class
+com\aicourse\saucedemo\pages\InventoryPage.class
+com\aicourse\saucedemo\pages\HeaderMenu.class
+com\aicourse\saucedemo\config\TestConfig.class
+com\aicourse\saucedemo\pages\LoginPage.class
